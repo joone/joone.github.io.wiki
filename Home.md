@@ -7,6 +7,7 @@ Welcome to the joone.github.io wiki!
 * https://github.com/alex-shpak/hugo-book
 * https://github.com/dillonzq/LoveIt
 
+* https://themes.gohugo.io/themes/hugo-theme-ladder/
 
 
 # links
